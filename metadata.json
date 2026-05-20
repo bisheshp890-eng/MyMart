@@ -1,0 +1,6 @@
+{
+  "name": "MyMart Littleton",
+  "description": "Premium B2B fleet fueling, diesel, & convenience hub in Littleton, CO. Request custom fleet accounts, snack pre-orders, and outdoor services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
